@@ -1,0 +1,11 @@
+.cell:hover {
+  stroke: var(--text);
+  stroke-width: 1.5;
+}
+
+#legend rect {
+  stroke: #fff;
+  stroke-width: 0.5;
+}
+
+#tooltip .tt-date { font-weight: 600; }

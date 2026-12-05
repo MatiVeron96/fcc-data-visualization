@@ -6,7 +6,7 @@ Los cinco proyectos de la certificación **Data Visualization V8** de freeCodeCa
 |---|---|---|
 | 1 | Gráfico de barras: PBI de EE. UU. | [`bar-chart/`](bar-chart/) |
 | 2 | Gráfico de dispersión: dopaje en el ciclismo | [`scatterplot/`](scatterplot/) |
-| 3 | Mapa de calor: temperatura global | `heat-map/` |
+| 3 | Mapa de calor: temperatura global | [`heat-map/`](heat-map/) |
 | 4 | Mapa coroplético: educación por condado | `choropleth/` |
 | 5 | Treemap: ventas de videojuegos | `treemap/` |
 
