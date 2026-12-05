@@ -1,0 +1,24 @@
+.tile {
+  stroke: #fff;
+  stroke-width: 1;
+}
+
+.tile:hover {
+  stroke: var(--text);
+  stroke-width: 2;
+}
+
+.tile-label {
+  font-size: 10px;
+  fill: #1d2330;
+  pointer-events: none;
+}
+
+#legend-wrap { margin-top: 20px; }
+
+#legend text {
+  fill: var(--muted);
+  font-size: 12px;
+}
+
+#tooltip .tt-name { font-weight: 600; }

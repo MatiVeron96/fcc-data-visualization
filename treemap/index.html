@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ventas de videojuegos · Treemap</title>
+  <link rel="stylesheet" href="../shared/base.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <a class="back" href="../">← Todos los proyectos</a>
+    <h1 id="title">Ventas de videojuegos</h1>
+    <p class="muted" id="description">Los 100 videojuegos más vendidos, agrupados por plataforma.</p>
+
+    <section class="chart-card">
+      <div id="chart"></div>
+      <div id="legend-wrap"></div>
+      <p class="source">
+        Fuente: <a href="https://github.com/freeCodeCamp/ProjectReferenceData">freeCodeCamp · ProjectReferenceData</a>
+      </p>
+    </section>
+  </main>
+
+  <div id="tooltip"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="script.js"></script>
+  <!-- Suite de tests de freeCodeCamp: elegir "D3: Tree Map" en el desplegable -->
+  <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
