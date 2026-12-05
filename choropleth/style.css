@@ -1,0 +1,19 @@
+.county:hover {
+  stroke: var(--text);
+  stroke-width: 1.2;
+}
+
+.states {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+#legend text {
+  fill: var(--muted);
+  font-size: 11px;
+}
+
+#tooltip .tt-name { font-weight: 600; }
