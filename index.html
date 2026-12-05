@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Visualization · Proyectos freeCodeCamp</title>
+  <link rel="stylesheet" href="shared/base.css" />
+  <style>
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-top: 24px; }
+    .card { display: block; padding: 20px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+    .card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .card h2 { margin: 0 0 6px; font-size: 1.05rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .9rem; }
+    .card.pending { opacity: .5; pointer-events: none; }
+    .num { color: var(--accent); font-weight: 600; font-size: .8rem; letter-spacing: .08em; }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <h1>Data Visualization con D3</h1>
+    <p class="muted">Los cinco proyectos de la certificación Data Visualization V8 de freeCodeCamp.</p>
+    <div class="grid">
+      <a class="card" href="bar-chart/">
+        <span class="num">01</span>
+        <h2>Gráfico de barras</h2>
+        <p>Producto bruto interno de Estados Unidos, 1947–2015.</p>
+      </a>
+      <a class="card pending" href="scatterplot/">
+        <span class="num">02</span>
+        <h2>Gráfico de dispersión</h2>
+        <p>Dopaje en el ciclismo profesional.</p>
+      </a>
+      <a class="card pending" href="heat-map/">
+        <span class="num">03</span>
+        <h2>Mapa de calor</h2>
+        <p>Temperatura global mensual, 1753–2015.</p>
+      </a>
+      <a class="card pending" href="choropleth/">
+        <span class="num">04</span>
+        <h2>Mapa coroplético</h2>
+        <p>Nivel educativo por condado en EE. UU.</p>
+      </a>
+      <a class="card pending" href="treemap/">
+        <span class="num">05</span>
+        <h2>Treemap</h2>
+        <p>Ventas de videojuegos por plataforma.</p>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

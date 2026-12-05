@@ -1,0 +1,12 @@
+.bar {
+  fill: var(--accent);
+}
+
+.bar:hover,
+.bar.active {
+  fill: var(--highlight);
+}
+
+#tooltip .tt-date {
+  font-weight: 600;
+}

@@ -1,0 +1,63 @@
+/* Estilos compartidos por todos los proyectos */
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --border: #e3e6eb;
+  --text: #1d2330;
+  --muted: #5d6677;
+  --accent: #2f6fdf;
+  --accent-soft: #9dbcf2;
+  --highlight: #f29d38;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.page { max-width: 1040px; margin: 0 auto; padding: 40px 24px; }
+
+h1 { margin: 0 0 4px; font-size: 1.8rem; }
+
+.muted { color: var(--muted); margin: 0; }
+
+.back { display: inline-block; margin-bottom: 16px; color: var(--accent); text-decoration: none; font-size: .9rem; }
+
+.chart-card {
+  margin-top: 24px;
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+
+.axis-label { fill: var(--muted); font-size: 12px; }
+
+.tick text { fill: var(--muted); font-size: 11px; }
+.tick line, .domain { stroke: #c5cad3; }
+
+#tooltip {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+  padding: 8px 12px;
+  background: var(--text);
+  color: #fff;
+  border-radius: 8px;
+  font-size: .85rem;
+  line-height: 1.35;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .18);
+  /* Sin transición: el test de fCC chequea la opacidad apenas ocurre el mouseover */
+  white-space: nowrap;
+}
+
+.source { margin-top: 12px; font-size: .8rem; color: var(--muted); }
+.source a { color: var(--muted); }
