@@ -1,0 +1,22 @@
+.dot {
+  stroke: #fff;
+  stroke-width: 1;
+  fill-opacity: 0.85;
+}
+
+.doping { fill: var(--highlight); }
+.clean  { fill: var(--accent); }
+
+.dot:hover {
+  stroke: var(--text);
+  stroke-width: 2;
+  fill-opacity: 1;
+}
+
+#legend text {
+  fill: var(--muted);
+  font-size: 12px;
+}
+
+#tooltip .tt-name { font-weight: 600; }
+#tooltip .tt-doping { margin-top: 6px; max-width: 280px; white-space: normal; color: #f6c48d; }
